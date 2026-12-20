@@ -231,7 +231,7 @@ footer b{color:var(--white)}
 <footer class="wrap">
   <span><b>Healthy U</b> · Health and fitness for Australian workers</span>
   <span><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></span>
-  <span>Contact: <a href="mailto:cal@healthyu.com.au">cal@healthyu.com.au</a></span>
+  <span>Contact: <a href="mailto:support@healthyu.com.au">support@healthyu.com.au</a></span>
   <span>© 2026 Healthy U · ABN 59 223 725 977 · Photos from Unsplash</span>
 </footer>
 <script>
@@ -317,8 +317,8 @@ footer b{color:var(--white)}
     btn.disabled = false;
     if (!ok && !ENQUIRY_ENDPOINT) {
       const lines = ["Name: " + entry.name, "Phone: " + (entry.phone || "(not given)"), "Email: " + (entry.email || "(not given)"), "", entry.comment];
-      location.href = "mailto:cal@healthyu.com.au?subject=" + encodeURIComponent("Healthy U enquiry from " + entry.name) + "&body=" + encodeURIComponent(lines.join("\n"));
-      return say("Your email app should open with your enquiry ready to send. If it doesn't, email cal@healthyu.com.au.");
+      location.href = "mailto:support@healthyu.com.au?subject=" + encodeURIComponent("Healthy U enquiry from " + entry.name) + "&body=" + encodeURIComponent(lines.join("\n"));
+      return say("Your email app should open with your enquiry ready to send. If it doesn't, email support@healthyu.com.au.");
     }
     if (!ok) return say("Sorry, your enquiry couldn't be sent right now. Please try again later.", true);
     const done = document.createElement("div");
