@@ -9,11 +9,11 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Healthy U">
 <meta property="og:title" content="Healthy U: health and fitness for Australian workers">
-<meta property="og:description" content="A weekly health and fitness plan from $7.95 per week. First 200 members get 6 weeks free, then $5 per week.">
+<meta property="og:description" content="A weekly health and fitness plan from $7.95 per week. Billed weekly, cancel anytime, no lock-in contracts. First 200 members get 6 weeks free, then $5 per week.">
 <meta property="og:url" content="https://healthyu.com.au/">
 <meta property="og:image" content="https://healthyu.com.au/thumb.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Healthy U: the health and fitness app. Start small. Aim high. Build a Healthy U. Weekly health and fitness plan from $7.95 per week. First 200 members get 6 weeks free, then $5 per week. Workplace and group bookings up to 50% off. Coming soon.">
+<meta name="description" content="Healthy U: the health and fitness app. Start small. Aim high. Build a Healthy U. Weekly health and fitness plan from $7.95 per week: billed weekly, cancel anytime, no lock-in contracts. First 200 members get 6 weeks free, then $5 per week. Workplace and group bookings up to 50% off. Coming soon.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,6 +69,9 @@ a.store:hover,a.store:focus-visible{background:var(--yellow);border-color:var(--
 .sticker strong sup{font-size:.5em;vertical-align:.7em;margin-right:2px}
 .sticker strong sup.c{font-size:.45em;margin:0 0 0 1px;letter-spacing:-.02em}
 .sticker span{display:block;font:800 clamp(1.3rem,2vw,1.6rem)/1 var(--display)}
+.bill-perks{list-style:none;margin:16px 0 18px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:340px}
+.bill-perks li{padding:6px 12px 6px 10px;border-radius:999px;background:rgba(8,38,22,.82);border:1px solid rgba(255,205,0,.55);backdrop-filter:blur(4px);color:var(--white);font-weight:700;font-size:.95rem;white-space:nowrap}
+.bill-perks li::before{content:"✓";color:var(--yellow);font-weight:800;margin-right:6px}
 .group{display:block;max-width:330px;padding:14px 18px;border-radius:16px;background:var(--white);color:var(--green);text-decoration:none;text-align:center;box-shadow:0 14px 30px -14px rgba(0,0,0,.6);transition:transform .15s}
 .group b{display:block;font:800 1.15rem/1.2 var(--display);letter-spacing:-.01em}
 .group b em{font-style:normal;background:var(--yellow);padding:0 6px;border-radius:6px;white-space:nowrap}
@@ -178,6 +181,9 @@ footer b{color:var(--white)}
         <strong>from <sup>$</sup>7<sup class="c">.95</sup></strong>
         <span>per week!</span>
       </p>
+      <ul class="bill-perks" aria-label="Membership terms">
+        <li>Billed weekly</li><li>Cancel anytime</li><li>No lock-in contracts</li>
+      </ul>
       <a class="group" href="#enquire">
         <b>Workplace or group booking? Save <em>up to 50%</em></b>
         <span>Enquire now</span>
